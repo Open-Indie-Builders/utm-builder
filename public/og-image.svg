@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" fill="none">
+  <rect width="1200" height="630" fill="#0B0B0C"/>
+  <rect x="60" y="60" width="1080" height="510" rx="12" fill="#111113" stroke="#222225" stroke-width="1"/>
+  <text x="120" y="200" font-family="monospace" font-size="72" fill="white" font-weight="500">OPEN/ UTM</text>
+  <text x="120" y="290" font-family="sans-serif" font-size="40" fill="#A1A1AA">Free Campaign URL Builder</text>
+  <line x1="120" y1="330" x2="400" y2="330" stroke="#333338" stroke-width="2"/>
+  <text x="120" y="390" font-family="sans-serif" font-size="26" fill="#71717A">Build and decode UTM-tagged URLs instantly</text>
+  <text x="120" y="435" font-family="sans-serif" font-size="26" fill="#71717A">Bulk mode / History / No sign-up required</text>
+  <rect x="120" y="475" width="220" height="48" rx="6" fill="white"/>
+  <text x="155" y="507" font-family="sans-serif" font-size="20" fill="#0B0B0C" font-weight="500">Try it free</text>
+</svg>

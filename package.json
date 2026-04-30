@@ -1,0 +1,46 @@
+{
+  "name": "open-utm-builder",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Free UTM campaign URL builder — generate, decode and manage UTM-tagged links for Google Analytics. No sign-up required.",
+  "homepage": "https://utm-builder.openindie.builders",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Open-Indie-Builders/utm-builder"
+  },
+  "license": "MIT",
+  "author": "Open Indie Builder",
+  "keywords": [
+    "utm",
+    "utm-builder",
+    "campaign-url",
+    "google-analytics",
+    "marketing",
+    "utm-parameters",
+    "url-builder"
+  ],
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "lint": "eslint .",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@open/ui-kit": "file:../open-ui-kit",
+    "framer-motion": "^12.23.26",
+    "lucide-react": "^0.562.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^5.0.0",
+    "autoprefixer": "^10.4.20",
+    "postcss": "^8.5.0",
+    "tailwindcss": "^3.4.17",
+    "typescript": "~5.8.3",
+    "vite": "^6.2.0"
+  }
+}
